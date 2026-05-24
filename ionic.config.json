@@ -1,0 +1,7 @@
+{
+  "name": "app-livreur",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
