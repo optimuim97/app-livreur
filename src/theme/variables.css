@@ -1,2 +1,121 @@
-/* For information on how to create your own theme, please refer to:
-http://ionicframework.com/docs/theming/ */
+/* ================================================================
+   App Livreur — Design System
+   Palette douce & professionnelle, inspirée de Rosa Beauty
+   ================================================================ */
+
+:root {
+  /* ── Primary : indigo doux ── */
+  --ion-color-primary:           #5b50e8;
+  --ion-color-primary-rgb:       91, 80, 232;
+  --ion-color-primary-contrast:  #ffffff;
+  --ion-color-primary-shade:     #4338ca;
+  --ion-color-primary-tint:      #ede9fe;
+
+  /* ── Secondary : violet ── */
+  --ion-color-secondary:         #8b5cf6;
+  --ion-color-secondary-rgb:     139, 92, 246;
+  --ion-color-secondary-contrast:#ffffff;
+  --ion-color-secondary-shade:   #7c3aed;
+  --ion-color-secondary-tint:    #f5f3ff;
+
+  /* ── Tertiary ── */
+  --ion-color-tertiary:          #06b6d4;
+  --ion-color-tertiary-rgb:      6, 182, 212;
+  --ion-color-tertiary-contrast: #ffffff;
+  --ion-color-tertiary-shade:    #0891b2;
+  --ion-color-tertiary-tint:     #e0f9ff;
+
+  /* ── Success ── */
+  --ion-color-success:           #10b981;
+  --ion-color-success-rgb:       16, 185, 129;
+  --ion-color-success-contrast:  #ffffff;
+  --ion-color-success-shade:     #059669;
+  --ion-color-success-tint:      #d1fae5;
+
+  /* ── Warning ── */
+  --ion-color-warning:           #f59e0b;
+  --ion-color-warning-rgb:       245, 158, 11;
+  --ion-color-warning-contrast:  #ffffff;
+  --ion-color-warning-shade:     #d97706;
+  --ion-color-warning-tint:      #fef3c7;
+
+  /* ── Danger ── */
+  --ion-color-danger:            #f43f5e;
+  --ion-color-danger-rgb:        244, 63, 94;
+  --ion-color-danger-contrast:   #ffffff;
+  --ion-color-danger-shade:      #e11d48;
+  --ion-color-danger-tint:       #ffe4e6;
+
+  /* ── Dark / Text ── */
+  --ion-color-dark:              #1e1b3a;
+  --ion-color-dark-rgb:          30, 27, 58;
+  --ion-color-dark-contrast:     #ffffff;
+  --ion-color-dark-shade:        #12101f;
+  --ion-color-dark-tint:         #374151;
+
+  /* ── Medium / Subtext ── */
+  --ion-color-medium:            #64748b;
+  --ion-color-medium-rgb:        100, 116, 139;
+  --ion-color-medium-contrast:   #ffffff;
+  --ion-color-medium-shade:      #475569;
+  --ion-color-medium-tint:       #94a3b8;
+
+  /* ── Light / Surfaces ── */
+  --ion-color-light:             #f8fafc;
+  --ion-color-light-rgb:         248, 250, 252;
+  --ion-color-light-contrast:    #1e1b3a;
+  --ion-color-light-shade:       #e2e8f0;
+  --ion-color-light-tint:        #ffffff;
+
+  /* ── App background ── */
+  --ion-background-color:        #f1f4fb;
+  --ion-background-color-rgb:    241, 244, 251;
+  --ion-text-color:              #1e1b3a;
+  --ion-text-color-rgb:          30, 27, 58;
+
+  --ion-card-background:         #ffffff;
+  --ion-font-family:             -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+
+  /* ── Toolbar ── */
+  --ion-toolbar-background:      #5b50e8;
+  --ion-toolbar-color:           #ffffff;
+
+  /* ── Custom tokens ── */
+  --app-shadow-sm:   0 1px 6px rgba(91,80,232,.08);
+  --app-shadow:      0 3px 16px rgba(91,80,232,.10);
+  --app-shadow-lg:   0 8px 32px rgba(91,80,232,.14);
+  --app-radius-sm:   10px;
+  --app-radius:      16px;
+  --app-radius-lg:   24px;
+}
+
+/* ── Global resets ──────────────────────────────────────────── */
+ion-toolbar { --border-style: none; }
+ion-content { --background: var(--ion-background-color); }
+
+ion-card {
+  border-radius: var(--app-radius) !important;
+  box-shadow: var(--app-shadow) !important;
+  margin: 0 !important;
+}
+
+ion-card-header { padding-bottom: 0; }
+
+ion-item {
+  --border-color: var(--ion-color-light-shade);
+  --highlight-color-focused: var(--ion-color-primary);
+}
+
+ion-badge { border-radius: 20px; font-weight: 600; }
+
+ion-segment {
+  --background: var(--ion-color-light);
+  border-radius: var(--app-radius-sm);
+}
+
+ion-segment-button {
+  --border-radius: var(--app-radius-sm);
+  --indicator-color: var(--ion-color-primary);
+  --color-checked: var(--ion-color-primary-contrast);
+  font-size: 0.8rem;
+}
